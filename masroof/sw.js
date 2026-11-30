@@ -1,4 +1,4 @@
-const CACHE = 'masroof-v2';
+const CACHE = 'masroof-v3';
 const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
@@ -26,7 +26,7 @@ self.addEventListener('fetch', e => {
   // ملفات الأبلكيشن: من النت الأول (عشان التحديثات) ولو مفيش نت من الكاش
   if (url.origin === location.origin) {
     e.respondWith(
-      fetch(req).then(res => { const copy = res.clone(); caches.open(CACHE).then(c => c.put(req, copy)); return res; })
+      fetch(req, { cache: 'no-cache' }).then(res => { const copy = res.clone(); caches.open(CACHE).then(c => c.put(req, copy)); return res; })
         .catch(() => caches.match(req).then(hit => hit || caches.match('./index.html')))
     );
   }
