@@ -301,6 +301,7 @@ const EXTRA_COLORS=['#d0782a','#4a7fbf','#8a5a9e','#2c8a72','#b5524f','#6b7d2c']
 const LS='masroof-bait-v2';
 let st={rows:{},pend:{},cfg:{url:'',key:'',name:''},last:0};
 try{const s=JSON.parse(localStorage.getItem(LS)||'null');if(s)st=Object.assign(st,s)}catch(e){}
+if(st.cfg.name==='المدام')st.cfg.name='أمنية';
 const persist=()=>{try{localStorage.setItem(LS,JSON.stringify(st))}catch(e){}};
 let view=curKey(),tab='home',filt='',lastDel=null,syncState='',deferredInstall=null;
 
@@ -367,7 +368,7 @@ setInterval(()=>{if(!document.hidden)sync()},30000);
 /* ---------- render ---------- */
 function itemRow(r){
   const add=r.k==='a';const c=add?{i:'wallet',c:'#2f8a5b',n:'فلوس زيادة'}:catInfo(r.cat);
-  const sub=[r.note,r.by?('سجّلها '+r.by):''].filter(Boolean).join(' · ');
+  const by=r.by==='المدام'?'أمنية':r.by;const sub=[r.note,by?('سجّلها '+by):''].filter(Boolean).join(' · ');
   return `<button class="it${add?' add':''}" data-id="${esc(r.id)}"><span class="ic" style="--c:${c.c}">${ico(c.i)}</span><span class="t"><b>${esc(add?'فلوس زيادة على الميزانية':r.cat)}</b>${sub?`<small>${esc(sub)}</small>`:''}</span><span class="amt">${add?'+':''}${fmt(r.amt)} ج</span></button>`;
 }
 const emptyBox=t=>`<div class="empty">${ico('wallet')}${t}</div>`;
@@ -563,7 +564,7 @@ function readJoin(){
 }
 function welcome(joined){
   openSheet(`<div class="welcome"><div class="logo">${ico('wallet')}</div><h3>مصروف البيت</h3><p>${joined?'التليفون ده اتربط بالمزامنة. فاضل تكتب اسمك.':'سجّل مصاريف البيت واعرف الفلوس هتكفّي لآخر الشهر ولا لأ.'}</p>
-  <label>مين بيستخدم التليفون ده؟</label><div class="pills" id="wp"><button data-n="كمال">كمال</button><button data-n="المدام">المدام</button></div>
+  <label>مين بيستخدم التليفون ده؟</label><div class="pills" id="wp"><button data-n="كمال">كمال</button><button data-n="أمنية">أمنية</button></div>
   <input id="wName" placeholder="أو اكتب الاسم" style="margin-top:8px" value="${esc(st.cfg.name)}">
   ${joined?'':`<label for="wBud">ميزانية الشهر (جنيه)</label><input id="wBud" type="number" inputmode="numeric" value="${defBudget()}">`}
   <button class="btn acc" id="wGo">يلا نبدأ</button></div>`,true);
