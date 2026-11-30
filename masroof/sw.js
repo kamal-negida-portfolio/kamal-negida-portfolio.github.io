@@ -1,4 +1,4 @@
-const CACHE = 'masroof-v1';
+const CACHE = 'masroof-v2';
 const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
