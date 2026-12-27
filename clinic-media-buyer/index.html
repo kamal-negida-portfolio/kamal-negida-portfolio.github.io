@@ -459,6 +459,9 @@ footer a{color:var(--accent)}
 @media (max-width:720px){.cards{grid-template-columns:1fr}}
 .mini-case{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:26px;display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:26px;align-items:start}
 .mini-case + .mini-case{margin-top:16px}
+.res-group{font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:780;line-height:1.5;color:var(--accent);margin:0 0 18px}
+.mini-case + .res-group{margin-top:48px}
+.mini-case .shot + .shot{margin-top:12px}
 .mini-case h3{font-size:clamp(1.2rem,2.4vw,1.5rem);font-weight:780;line-height:1.25;margin-bottom:4px}
 .mini-case .meta{color:var(--muted);font-size:.86rem;margin-bottom:18px}
 .mini-case .kpis{margin-bottom:16px}
@@ -485,7 +488,7 @@ footer a{color:var(--accent)}
 .svc-links a{color:var(--muted)}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@graph": [{"@type": "Service", "name": "Media buyer for clinics and doctors", "serviceType": "Clinics", "url": "https://kamalnegida.com/clinic-media-buyer/", "inLanguage": "en", "description": "Media buyer for clinics and doctors: Meta messaging campaigns that bring patient inquiries and bookings. 34,996 conversations for one clinic, and conversations from 6.00 EGP.", "provider": {"@type": "Person", "@id": "https://kamalnegida.com/#kamal", "name": "Kamal Negida", "url": "https://kamalnegida.com/"}, "areaServed": [{"@type": "Country", "name": "Egypt"}, {"@type": "Country", "name": "Saudi Arabia"}, {"@type": "Country", "name": "United Arab Emirates"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does a media buyer do for a clinic?", "acceptedAnswer": {"@type": "Answer", "text": "A media buyer for clinics plans and runs paid ads, mostly on Facebook and Instagram, that bring patient inquiries through WhatsApp or Messenger. That covers targeting by area, writing and testing ads per service, managing budget, and reporting on cost per conversation and bookings."}}, {"@type": "Question", "name": "Which clinic specialties have you worked with?", "acceptedAnswer": {"@type": "Answer", "text": "Pediatric surgery, dermatology and laser, aesthetics, ENT, orthopedics, laparoscopic and obesity surgery, gynecology and obstetrics, and dental clinics, mainly in Egypt."}}, {"@type": "Question", "name": "What is a good cost per conversation for clinics in Egypt?", "acceptedAnswer": {"@type": "Answer", "text": "It varies by specialty, area and offer. In the accounts on this page it ranged from 6.00 EGP for a dermatology campaign to around 16 EGP for orthopedics. The number to watch is the cost per actual booking."}}, {"@type": "Question", "name": "Messenger or WhatsApp for clinic ads?", "acceptedAnswer": {"@type": "Answer", "text": "Both work. WhatsApp suits clinics that book by phone, while Messenger and Instagram Direct keep everything inside Meta. The best choice is the channel your reception team answers fastest."}}, {"@type": "Question", "name": "Do medical ads have special rules on Meta?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Meta restricts some health claims and before-and-after content, and some targeting options are limited for health topics. Campaigns have to be built to stay within these policies so the account isn't restricted."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://kamalnegida.com/"}, {"@type": "ListItem", "position": 2, "name": "Clinics", "item": "https://kamalnegida.com/clinic-media-buyer/"}]}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "Service", "name": "Media buyer for clinics and doctors", "serviceType": "Clinics", "url": "https://kamalnegida.com/clinic-media-buyer/", "inLanguage": "en", "description": "Media buyer for clinics and doctors: Meta messaging campaigns that bring patient inquiries and bookings. 34,996 conversations for one clinic, and conversations from 6.00 EGP.", "provider": {"@type": "Person", "@id": "https://kamalnegida.com/#kamal", "name": "Kamal Negida", "url": "https://kamalnegida.com/"}, "areaServed": [{"@type": "Country", "name": "Egypt"}, {"@type": "Country", "name": "Saudi Arabia"}, {"@type": "Country", "name": "United Arab Emirates"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does a media buyer do for a clinic?", "acceptedAnswer": {"@type": "Answer", "text": "A media buyer for clinics plans and runs paid ads, mostly on Facebook and Instagram, that bring patient inquiries through WhatsApp or Messenger. That covers targeting by area, writing and testing ads per service, managing budget, and reporting on cost per conversation and bookings."}}, {"@type": "Question", "name": "Which clinic specialties have you worked with?", "acceptedAnswer": {"@type": "Answer", "text": "Pediatric surgery, dermatology and laser, aesthetics, ENT, orthopedics, laparoscopic and obesity surgery, gynecology and obstetrics, and dental clinics, mainly in Egypt."}}, {"@type": "Question", "name": "What is a good cost per conversation for clinics in Egypt?", "acceptedAnswer": {"@type": "Answer", "text": "It varies by specialty, area and offer. In the accounts on this page it ranged from 6.00 EGP for the best dermatology campaign to around 24 EGP for the largest ad of an aesthetics clinic. The number to watch is the cost per actual booking."}}, {"@type": "Question", "name": "Messenger or WhatsApp for clinic ads?", "acceptedAnswer": {"@type": "Answer", "text": "Both work. WhatsApp suits clinics that book by phone, while Messenger and Instagram Direct keep everything inside Meta. The best choice is the channel your reception team answers fastest."}}, {"@type": "Question", "name": "Do medical ads have special rules on Meta?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Meta restricts some health claims and before-and-after content, and some targeting options are limited for health topics. Campaigns have to be built to stay within these policies so the account isn't restricted."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://kamalnegida.com/"}, {"@type": "ListItem", "position": 2, "name": "Clinics", "item": "https://kamalnegida.com/clinic-media-buyer/"}]}]}
 </script>
 </head>
 <body>
@@ -514,7 +517,7 @@ footer a{color:var(--accent)}
     </div>
     <aside class="summary" aria-label="Clinic results">
       <div class="summary-head"><strong>Clinic results</strong><span class="label">Meta Ads</span></div>
-      <div class="summary-row lead"><span class="k">Conversations for one pediatric surgery clinic</span><span class="v num dotted">34,996</span></div><div class="summary-row"><span class="k">Cost per conversation, best dermatology campaign</span><span class="v num dotted">6.00<small>EGP</small></span></div><div class="summary-row"><span class="k">Conversations from 11 ads, dermatology &amp; laser</span><span class="v num dotted">13,521</span></div><div class="summary-row"><span class="k">Clinic accounts in this portfolio</span><span class="v num dotted">8</span></div>
+      <div class="summary-row lead"><span class="k">Conversations for one pediatric surgery clinic</span><span class="v num dotted">34,996</span></div><div class="summary-row"><span class="k">Cost per conversation, best dermatology campaign</span><span class="v num dotted">6.00<small>EGP</small></span></div><div class="summary-row"><span class="k">Conversations from 11 ads, dermatology &amp; laser</span><span class="v num dotted">13,521</span></div><div class="summary-row"><span class="k">Clinic accounts in this portfolio</span><span class="v num dotted">10</span></div>
       <div class="summary-foot">Every figure is from Ads Manager screenshots in the case studies.</div>
     </aside>
   </div>
@@ -538,19 +541,7 @@ footer a{color:var(--accent)}
   <div class="wrap">
     <div class="sec-head"><div><span class="label">Results</span><h2>Clinic campaigns, real numbers.</h2></div></div>
     
-    <article class="mini-case">
-      <div>
-        <h3>Dr. Ahmed Salama: patient inquiries at scale</h3>
-        <p class="meta">Pediatric surgery · Egypt · Messenger campaigns</p>
-        <div class="kpis"><div class="kpi"><div class="v num">34,996</div><div class="k">Conversations</div></div><div class="kpi"><div class="v num">464,158<small>EGP</small></div><div class="k">Amount spent</div></div><div class="kpi"><div class="v num">13.26<small>EGP</small></div><div class="k">Avg. cost / conv.</div></div><div class="kpi"><div class="v num">8.56<small>EGP</small></div><div class="k">Best area campaign</div></div></div>
-        <p class="txt">Splitting campaigns by area and placement showed that Madinah Nasr and broad delivery brought conversations for under 9 EGP, about half the cost of the Instagram-only campaign.</p>
-        <a class="more" href="../#case-salama">Full case study on the main page →</a>
-      </div>
-      <div>
-        <a class="shot" href="../img/ads-manager-results-from-24-ads-34-996-messaging-c.webp" target="_blank" rel="noopener"><img src="../img/ads-manager-results-from-24-ads-34-996-messaging-c.webp" alt="Ads Manager: results from 24 ads, 34,996 messaging conversations, 464,158 EGP spent" loading="lazy" decoding="async"></a>
-        <p class="shot-cap">Ads Manager screenshot. Click to enlarge.</p>
-      </div>
-    </article>
+    <h3 class="res-group">Aesthetics &amp; dermatology clinics</h3>
     <article class="mini-case">
       <div>
         <h3>Dermalia Clinic: same offer, two setups</h3>
@@ -577,13 +568,124 @@ footer a{color:var(--accent)}
         <p class="shot-cap">Ads Manager screenshot. Click to enlarge.</p>
       </div>
     </article>
+    <article class="mini-case">
+      <div>
+        <h3>White Glow Clinics (Dr. Sahar Heikal): messaging at scale</h3>
+        <p class="meta">Aesthetics &amp; dermatology · Egypt</p>
+        <div class="kpis"><div class="kpi"><div class="v num">9,447</div><div class="k">Messaging contacts</div></div><div class="kpi"><div class="v num">218,909<small>EGP</small></div><div class="k">Amount spent</div></div><div class="kpi"><div class="v num">441,861</div><div class="k">Accounts reached</div></div><div class="kpi"><div class="v num">99</div><div class="k">Ads run</div></div></div>
+        <p class="txt">The highest-volume ad in the screenshot brought 2,907 conversations at 23.74 EGP; the lowest-cost one brought 723 at 12.66 EGP.</p>
+      </div>
+      <div>
+        <a class="shot" href="../img/white-glow-ads-manager.webp" target="_blank" rel="noopener"><img src="../img/white-glow-ads-manager.webp" alt="Results from 99 ads: 9,447 messaging contacts, 218,909 EGP spent" loading="lazy" decoding="async"></a>
+        <p class="shot-cap">Ads Manager screenshot. Click to enlarge.</p>
+      </div>
+    </article>
+    <article class="mini-case">
+      <div>
+        <h3>Velura Clinics: continuous ad testing</h3>
+        <p class="meta">Dermatology &amp; aesthetics · Sheikh Zayed, Egypt</p>
+        <div class="kpis"><div class="kpi"><div class="v num">9.49<small>EGP</small></div><div class="k">Cost / conv., best ad shown</div></div><div class="kpi"><div class="v num">281,035</div><div class="k">Accounts reached</div></div><div class="kpi"><div class="v num">67,082<small>EGP</small></div><div class="k">Amount spent</div></div><div class="kpi"><div class="v num">211</div><div class="k">Ads run</div></div></div>
+        <p class="txt">The best ad in the screenshot brought 884 conversations at 9.49 EGP, and the next one 327 at 11.11 EGP.</p>
+      </div>
+      <div>
+        <a class="shot" href="../img/velura-ads-manager.webp" target="_blank" rel="noopener"><img src="../img/velura-ads-manager.webp" alt="Results from 211 ads: 281,035 reach, 67,082 EGP spent" loading="lazy" decoding="async"></a>
+        <p class="shot-cap">Ads Manager screenshot. Click to enlarge.</p>
+      </div>
+    </article>
+    <h3 class="res-group">Other medical specialties</h3>
+    <article class="mini-case">
+      <div>
+        <h3>Dr. Ahmed Salama: patient inquiries at scale</h3>
+        <p class="meta">Pediatric surgery · Egypt · Messenger campaigns</p>
+        <div class="kpis"><div class="kpi"><div class="v num">34,996</div><div class="k">Conversations</div></div><div class="kpi"><div class="v num">464,158<small>EGP</small></div><div class="k">Amount spent</div></div><div class="kpi"><div class="v num">13.26<small>EGP</small></div><div class="k">Avg. cost / conv.</div></div><div class="kpi"><div class="v num">8.56<small>EGP</small></div><div class="k">Best area campaign</div></div></div>
+        <p class="txt">Splitting campaigns by area and placement showed that Madinah Nasr and broad delivery brought conversations for under 9 EGP, about half the cost of the Instagram-only campaign.</p>
+        <a class="more" href="../#case-salama">Full case study on the main page →</a>
+      </div>
+      <div>
+        <a class="shot" href="../img/ads-manager-results-from-24-ads-34-996-messaging-c.webp" target="_blank" rel="noopener"><img src="../img/ads-manager-results-from-24-ads-34-996-messaging-c.webp" alt="Ads Manager: results from 24 ads, 34,996 messaging conversations, 464,158 EGP spent" loading="lazy" decoding="async"></a>
+        <p class="shot-cap">Ads Manager screenshot. Click to enlarge.</p>
+      </div>
+    </article>
+    <article class="mini-case">
+      <div>
+        <h3>Royal Dental Clinic: low-cost engagement</h3>
+        <p class="meta">Dental implants &amp; cosmetic · Egypt · Engagement campaigns</p>
+        <div class="kpis"><div class="kpi"><div class="v num">294,508</div><div class="k">Post engagements</div></div><div class="kpi"><div class="v num">0.08<small>EGP</small></div><div class="k">Cost / engagement</div></div><div class="kpi"><div class="v num">23,938<small>EGP</small></div><div class="k">Amount spent</div></div><div class="kpi"><div class="v num">479,226</div><div class="k">Accounts reached</div></div></div>
+        <p class="txt">Engagement campaigns across 33 ads to introduce the clinic and its services.</p>
+      </div>
+      <div>
+        <a class="shot" href="../img/royal-ads-manager.webp" target="_blank" rel="noopener"><img src="../img/royal-ads-manager.webp" alt="Results from 33 ads: 294,508 post engagements at 0.08 EGP" loading="lazy" decoding="async"></a>
+        <p class="shot-cap">Ads Manager screenshot. Click to enlarge.</p>
+      </div>
+    </article>
+    <article class="mini-case">
+      <div>
+        <h3>Dr. Ahmad Abdel Hameed: campaigns by service and area</h3>
+        <p class="meta">ENT · Egypt</p>
+        <div class="kpis"><div class="kpi"><div class="v num">1.39M</div><div class="k">Accounts reached</div></div><div class="kpi"><div class="v num">109,454<small>EGP</small></div><div class="k">Amount spent</div></div><div class="kpi"><div class="v num">10.88<small>EGP</small></div><div class="k">Cost / conv., tonsil surgery</div></div><div class="kpi"><div class="v num">39</div><div class="k">Ads run</div></div></div>
+        <p class="txt">The tonsil-surgery campaign brought 1,101 conversations at 10.88 EGP; the Cairo, Giza &amp; Sharqia campaign brought 929 at 15.00 EGP.</p>
+      </div>
+      <div>
+        <a class="shot" href="../img/ent-ads-manager.webp" target="_blank" rel="noopener"><img src="../img/ent-ads-manager.webp" alt="Results from 39 ads: 1.39M reach, 109,454 EGP spent" loading="lazy" decoding="async"></a>
+        <a class="shot" href="../img/ent_camp-ads-manager.webp" target="_blank" rel="noopener"><img src="../img/ent_camp-ads-manager.webp" alt="Two ENT campaigns: 929 and 1,101 conversations" loading="lazy" decoding="async"></a>
+        <p class="shot-cap">Ads Manager screenshot. Click to enlarge.</p>
+      </div>
+    </article>
+    <article class="mini-case">
+      <div>
+        <h3>Dr. Eman Askar: two ads, even results</h3>
+        <p class="meta">Gynecology &amp; obstetrics · Egypt</p>
+        <div class="kpis"><div class="kpi"><div class="v num">2,158</div><div class="k">Conversations</div></div><div class="kpi"><div class="v num">11.43<small>EGP</small></div><div class="k">Avg. cost / conv.</div></div><div class="kpi"><div class="v num">24,662<small>EGP</small></div><div class="k">Amount spent</div></div><div class="kpi"><div class="v num">298,931</div><div class="k">Accounts reached</div></div></div>
+        <p class="txt">Two messaging ads, each delivering about 1,100 conversations.</p>
+      </div>
+      <div>
+        <a class="shot" href="../img/eman-ads-manager.webp" target="_blank" rel="noopener"><img src="../img/eman-ads-manager.webp" alt="Results from 2 ads: 2,158 messaging conversations at 11.43 EGP" loading="lazy" decoding="async"></a>
+        <p class="shot-cap">Ads Manager screenshot. Click to enlarge.</p>
+      </div>
+    </article>
+    <article class="mini-case">
+      <div>
+        <h3>Dr. Gamal Elsawy: orthopedic patient inquiries</h3>
+        <p class="meta">Orthopedics · Egypt</p>
+        <div class="kpis"><div class="kpi"><div class="v num">2,356</div><div class="k">Conversations</div></div><div class="kpi"><div class="v num">16.12<small>EGP</small></div><div class="k">Avg. cost / conv.</div></div><div class="kpi"><div class="v num">37,979<small>EGP</small></div><div class="k">Amount spent</div></div><div class="kpi"><div class="v num">356,615</div><div class="k">Accounts reached</div></div></div>
+        <p class="txt">Six ads; the best one brought 856 conversations at 13.05 EGP.</p>
+      </div>
+      <div>
+        <a class="shot" href="../img/gamal-ads-manager.webp" target="_blank" rel="noopener"><img src="../img/gamal-ads-manager.webp" alt="Results from 6 ads: 2,356 messaging conversations at 16.12 EGP" loading="lazy" decoding="async"></a>
+        <p class="shot-cap">Ads Manager screenshot. Click to enlarge.</p>
+      </div>
+    </article>
+    <article class="mini-case">
+      <div>
+        <h3>Orthopedic surgery: one campaign per procedure</h3>
+        <p class="meta">Hip surgery &amp; arthroscopy · Egypt</p>
+        <div class="kpis"><div class="kpi"><div class="v num">677</div><div class="k">Conversations</div></div><div class="kpi"><div class="v num">14.67<small>EGP</small></div><div class="k">Avg. cost / conv.</div></div><div class="kpi"><div class="v num">13.78<small>EGP</small></div><div class="k">Cost / conv., hip surgery</div></div><div class="kpi"><div class="v num">19.17<small>EGP</small></div><div class="k">Cost / conv., arthroscopy</div></div></div>
+        <p class="txt">The hip surgery campaign brought 565 conversations and the arthroscopy campaign 112.</p>
+      </div>
+      <div>
+        <a class="shot" href="../img/ortho-ads-manager.webp" target="_blank" rel="noopener"><img src="../img/ortho-ads-manager.webp" alt="Arthroscopy 112 conversations at 19.17 EGP; hip 565 at 13.78 EGP" loading="lazy" decoding="async"></a>
+        <p class="shot-cap">Ads Manager screenshot. Click to enlarge.</p>
+      </div>
+    </article>
+    <article class="mini-case">
+      <div>
+        <h3>Dr. Mohammed Nafea: wide reach for obesity surgery</h3>
+        <p class="meta">Laparoscopic &amp; obesity surgery · Egypt</p>
+        <div class="kpis"><div class="kpi"><div class="v num">371,118</div><div class="k">Accounts reached</div></div><div class="kpi"><div class="v num">18,816<small>EGP</small></div><div class="k">Amount spent</div></div><div class="kpi"><div class="v num">7</div><div class="k">Ads run</div></div><div class="kpi"><div class="v num">2.45</div><div class="k">Avg. frequency</div></div></div>
+        <p class="txt">The top two ads brought 427 conversations at 18.23 EGP and 383 at 18.84 EGP.</p>
+      </div>
+      <div>
+        <a class="shot" href="../img/nafea-ads-manager.webp" target="_blank" rel="noopener"><img src="../img/nafea-ads-manager.webp" alt="Results from 7 ads: 371,118 reach, 18,816 EGP spent" loading="lazy" decoding="async"></a>
+        <p class="shot-cap">Ads Manager screenshot. Click to enlarge.</p>
+      </div>
+    </article>
   </div>
 </section>
 
 <section class="section" id="faq">
   <div class="wrap">
     <div class="sec-head"><div><span class="label">FAQ</span><h2>Clinic ads: common questions.</h2></div></div>
-    <div class="faq"><details><summary>What does a media buyer do for a clinic?</summary><p>A media buyer for clinics plans and runs paid ads, mostly on Facebook and Instagram, that bring patient inquiries through WhatsApp or Messenger. That covers targeting by area, writing and testing ads per service, managing budget, and reporting on cost per conversation and bookings.</p></details><details><summary>Which clinic specialties have you worked with?</summary><p>Pediatric surgery, dermatology and laser, aesthetics, ENT, orthopedics, laparoscopic and obesity surgery, gynecology and obstetrics, and dental clinics, mainly in Egypt.</p></details><details><summary>What is a good cost per conversation for clinics in Egypt?</summary><p>It varies by specialty, area and offer. In the accounts on this page it ranged from 6.00 EGP for a dermatology campaign to around 16 EGP for orthopedics. The number to watch is the cost per actual booking.</p></details><details><summary>Messenger or WhatsApp for clinic ads?</summary><p>Both work. WhatsApp suits clinics that book by phone, while Messenger and Instagram Direct keep everything inside Meta. The best choice is the channel your reception team answers fastest.</p></details><details><summary>Do medical ads have special rules on Meta?</summary><p>Yes. Meta restricts some health claims and before-and-after content, and some targeting options are limited for health topics. Campaigns have to be built to stay within these policies so the account isn&#x27;t restricted.</p></details></div>
+    <div class="faq"><details><summary>What does a media buyer do for a clinic?</summary><p>A media buyer for clinics plans and runs paid ads, mostly on Facebook and Instagram, that bring patient inquiries through WhatsApp or Messenger. That covers targeting by area, writing and testing ads per service, managing budget, and reporting on cost per conversation and bookings.</p></details><details><summary>Which clinic specialties have you worked with?</summary><p>Pediatric surgery, dermatology and laser, aesthetics, ENT, orthopedics, laparoscopic and obesity surgery, gynecology and obstetrics, and dental clinics, mainly in Egypt.</p></details><details><summary>What is a good cost per conversation for clinics in Egypt?</summary><p>It varies by specialty, area and offer. In the accounts on this page it ranged from 6.00 EGP for the best dermatology campaign to around 24 EGP for the largest ad of an aesthetics clinic. The number to watch is the cost per actual booking.</p></details><details><summary>Messenger or WhatsApp for clinic ads?</summary><p>Both work. WhatsApp suits clinics that book by phone, while Messenger and Instagram Direct keep everything inside Meta. The best choice is the channel your reception team answers fastest.</p></details><details><summary>Do medical ads have special rules on Meta?</summary><p>Yes. Meta restricts some health claims and before-and-after content, and some targeting options are limited for health topics. Campaigns have to be built to stay within these policies so the account isn&#x27;t restricted.</p></details></div>
   </div>
 </section>
 
