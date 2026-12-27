@@ -579,7 +579,7 @@ footer a{color:var(--accent)}
   <div class="wrap strip-inner">
     <span class="label">Accounts shown here</span>
     <div class="marquee"><div class="marquee-track" id="marq">
-      <span>La Maison Real Estate</span><span>Dr. Ahmed Salama</span><span>Dermalia Clinic</span><span>Dr. Mohammed Fawzy</span><span>Dr. Ahmad Abdel Hameed</span><span>Dr. Gamal Elsawy</span><span>Dr. Eman Askar</span><span>Dr. Mohammed Nafea</span><span>Royal Dental Clinic</span><span>El Naggar Pharmacy</span><span>Silah Pharmacy</span><span>Awlad Salem Electronics</span><span>Diamond Cosmetics</span><span>Eshraka Accessories</span><span>VRIO</span><span>Zad Africa Foundation</span><span>Kayan Restaurant</span>
+      <span>La Maison Real Estate</span><span>Dr. Ahmed Salama</span><span>Dermalia Clinic</span><span>Dr. Mohammed Fawzy</span><span>White Glow Clinics</span><span>Velura Clinics</span><span>Dr. Ahmad Abdel Hameed</span><span>Dr. Gamal Elsawy</span><span>Dr. Eman Askar</span><span>Dr. Mohammed Nafea</span><span>Royal Dental Clinic</span><span>El Naggar Pharmacy</span><span>Silah Pharmacy</span><span>Awlad Salem Electronics</span><span>Diamond Cosmetics</span><span>Eshraka Accessories</span><span>VRIO</span><span>Zad Africa Foundation</span><span>Kayan Restaurant</span>
     </div></div>
   </div>
 </div>
@@ -1046,7 +1046,7 @@ footer a{color:var(--accent)}
         <div class="side-block">
           <h3>Industries</h3>
           <div class="ind-list">
-            <span class="ind">Healthcare clinics<b>8</b></span>
+            <span class="ind">Healthcare clinics<b>10</b></span>
             <span class="ind">Real estate<b>1</b></span>
             <span class="ind">E-commerce &amp; retail<b>5</b></span>
             <span class="ind">Pharmacies<b>2</b></span>
@@ -1199,11 +1199,13 @@ footer a{color:var(--accent)}
 
 <script>
 const LOGOS = {
+  whiteglow:"img/white-glow-logo.webp", velura:"img/velura-logo.webp",
   ent:"img/ent-logo.webp", gamal:"img/gamal-logo.webp", eman:"img/eman-logo.webp", nafea:"img/nafea-logo.webp",
   royal:"img/royal-logo.webp", naggar:"img/naggar-logo.webp", silah:"img/silah-logo.webp", awlad:"img/awlad-logo.webp",
   diamond:"img/diamond-logo.webp", eshraka:"img/eshraka-logo.webp", vrio:"img/vrio-logo.webp", zad:"img/zad-logo.webp"
 };
 const SHOTS = {
+  whiteglow:"img/white-glow-ads-manager.webp", velura:"img/velura-ads-manager.webp",
   ent:"img/ent-ads-manager.webp", ent_camp:"img/ent_camp-ads-manager.webp", ent_acc:"img/ent_acc-ads-manager.webp",
   gamal:"img/gamal-ads-manager.webp", ortho:"img/ortho-ads-manager.webp", eman:"img/eman-ads-manager.webp", nafea:"img/nafea-ads-manager.webp",
   royal:"img/royal-ads-manager.webp", naggar:"img/naggar-ads-manager.webp", silah:"img/silah-ads-manager.webp", awlad:"img/awlad-ads-manager.webp",
@@ -1212,6 +1214,14 @@ const SHOTS = {
 
 /* Account totals exactly as shown in each screenshot. */
 const ACCOUNTS = [
+  { key:"whiteglow", name:"Dr. Sahar Heikal - White Glow Clinics", sub:"Aesthetics & dermatology · Egypt", cat:"health",
+    kpis:[["9,447","Messaging contacts"],["218,909","EGP spent",1],["441,861","Accounts reached"],["99","Ads run"]],
+    note:"Highest-volume ad in the screenshot: 2,907 conversations at 23.74 EGP. Lowest cost: 723 conversations at 12.66 EGP.",
+    shots:[["whiteglow","Results from 99 ads: 9,447 messaging contacts, 218,909 EGP spent"]] },
+  { key:"velura", name:"Velura Clinics", sub:"Dermatology & aesthetics · Sheikh Zayed, Egypt", cat:"health",
+    kpis:[["281,035","Accounts reached"],["67,082","EGP spent",1],["9.49","EGP / conv., best ad shown",1],["211","Ads run"]],
+    note:"Best ad in the screenshot: 884 conversations at 9.49 EGP. The next one brought 327 at 11.11 EGP.",
+    shots:[["velura","Results from 211 ads: 281,035 reach, 67,082 EGP spent"]] },
   { key:"ent", name:"Dr. Ahmad Abdel Hameed", sub:"ENT clinic · Egypt", cat:"health",
     kpis:[["1.39M","Accounts reached"],["109,454","EGP spent",1],["39","Ads run"],["3.37","Avg. frequency"]],
     note:"Tonsil-surgery campaign: 1,101 conversations at 10.88 EGP. Cairo, Giza & Sharqia campaign: 929 at 15.00 EGP.",

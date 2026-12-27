@@ -620,7 +620,7 @@ footer a{color:var(--accent)}
   <div class="wrap strip-inner">
     <span class="label">حسابات في هذا البورتفوليو</span>
     <div class="marquee"><div class="marquee-track" id="marq">
-      <span>لا ميزون العقارية</span><span>د. أحمد سلامة</span><span>عيادة ديرماليا</span><span>د. محمد فوزي</span><span>د. أحمد عبد الحميد</span><span>د. جمال الصاوي</span><span>د. إيمان عسكر</span><span>د. محمد نافع</span><span>رويال دنتال كلينك</span><span>صيدلية النجار</span><span>Silah Pharmacy</span><span>أولاد سالم للأجهزة الكهربائية</span><span>دايموند كوزمتكس</span><span>إشراقة للإكسسوارات</span><span>VRIO</span><span>مؤسسة زاد أفريقيا</span><span>مطعم كيان</span>
+      <span>لا ميزون العقارية</span><span>د. أحمد سلامة</span><span>عيادة ديرماليا</span><span>د. محمد فوزي</span><span>وايت جلو كلينكس</span><span>فيلورا كلينكس</span><span>د. أحمد عبد الحميد</span><span>د. جمال الصاوي</span><span>د. إيمان عسكر</span><span>د. محمد نافع</span><span>رويال دنتال كلينك</span><span>صيدلية النجار</span><span>Silah Pharmacy</span><span>أولاد سالم للأجهزة الكهربائية</span><span>دايموند كوزمتكس</span><span>إشراقة للإكسسوارات</span><span>VRIO</span><span>مؤسسة زاد أفريقيا</span><span>مطعم كيان</span>
     </div></div>
   </div>
 </div>
@@ -1087,7 +1087,7 @@ footer a{color:var(--accent)}
         <div class="side-block">
           <h3>المجالات</h3>
           <div class="ind-list">
-            <span class="ind">عيادات طبية<b>8</b></span>
+            <span class="ind">عيادات طبية<b>10</b></span>
             <span class="ind">عقارات<b>1</b></span>
             <span class="ind">متاجر إلكترونية وتجزئة<b>5</b></span>
             <span class="ind">صيدليات<b>2</b></span>
@@ -1240,11 +1240,13 @@ footer a{color:var(--accent)}
 
 <script>
 const LOGOS = {
+  whiteglow:"../img/white-glow-logo.webp", velura:"../img/velura-logo.webp",
   ent:"../img/ent-logo.webp", gamal:"../img/gamal-logo.webp", eman:"../img/eman-logo.webp", nafea:"../img/nafea-logo.webp",
   royal:"../img/royal-logo.webp", naggar:"../img/naggar-logo.webp", silah:"../img/silah-logo.webp", awlad:"../img/awlad-logo.webp",
   diamond:"../img/diamond-logo.webp", eshraka:"../img/eshraka-logo.webp", vrio:"../img/vrio-logo.webp", zad:"../img/zad-logo.webp"
 };
 const SHOTS = {
+  whiteglow:"../img/white-glow-ads-manager.webp", velura:"../img/velura-ads-manager.webp",
   ent:"../img/ent-ads-manager.webp", ent_camp:"../img/ent_camp-ads-manager.webp", ent_acc:"../img/ent_acc-ads-manager.webp",
   gamal:"../img/gamal-ads-manager.webp", ortho:"../img/ortho-ads-manager.webp", eman:"../img/eman-ads-manager.webp", nafea:"../img/nafea-ads-manager.webp",
   royal:"../img/royal-ads-manager.webp", naggar:"../img/naggar-ads-manager.webp", silah:"../img/silah-ads-manager.webp", awlad:"../img/awlad-ads-manager.webp",
@@ -1253,6 +1255,14 @@ const SHOTS = {
 
 /* Account totals exactly as shown in each screenshot. */
 const ACCOUNTS = [
+  { key:"whiteglow", name:"د. سحر هيكل - وايت جلو كلينكس", sub:"تجميل وجلدية · مصر", cat:"health",
+    kpis:[["9,447","جهة تواصل بالرسائل"],["218,909","ج.م إنفاق",1],["441,861","حساب تم الوصول له"],["99","إعلان"]],
+    note:"أعلى إعلان في عدد المحادثات بلقطة الشاشة: 2,907 محادثة بتكلفة 23.74 ج.م. وأقلها تكلفة: 723 محادثة بتكلفة 12.66 ج.م.",
+    shots:[["whiteglow","نتائج 99 إعلان: 9,447 جهة تواصل بالرسائل، إنفاق 218,909 ج.م"]] },
+  { key:"velura", name:"فيلورا كلينكس", sub:"جلدية وتجميل · الشيخ زايد، مصر", cat:"health",
+    kpis:[["281,035","حساب تم الوصول له"],["67,082","ج.م إنفاق",1],["9.49","ج.م / محادثة، أفضل إعلان ظاهر",1],["211","إعلان"]],
+    note:"أفضل إعلان في لقطة الشاشة: 884 محادثة بتكلفة 9.49 ج.م. والتالي له حقق 327 محادثة بتكلفة 11.11 ج.م.",
+    shots:[["velura","نتائج 211 إعلان: وصول 281,035، إنفاق 67,082 ج.م"]] },
   { key:"ent", name:"د. أحمد عبد الحميد", sub:"عيادة أنف وأذن وحنجرة · مصر", cat:"health",
     kpis:[["1.39M","حساب تم الوصول له"],["109,454","ج.م إنفاق",1],["39","إعلان"],["3.37","متوسط التكرار"]],
     note:"حملة جراحة اللوز: 1,101 محادثة بتكلفة 10.88 ج.م. حملة القاهرة والجيزة والشرقية: 929 محادثة بتكلفة 15.00 ج.م.",
